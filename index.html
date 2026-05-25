@@ -1,50 +1,24 @@
 <!DOCTYPE html>
-<html lang="id">
+<html>
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width">
 <title>Seblak Wafiq</title>
 <link rel="stylesheet" href="style.css">
-<link rel="manifest" href="manifest.json">
 </head>
-
 <body>
-
-<!-- HEADER -->
-<div class="app-header">
-  <h2>🔥 Seblak Wafiq</h2>
-</div>
-
-<!-- MENU -->
-<div class="menu-list">
-
-  <div class="menu-item">
-    <img src="images/seblak1.jpg">
-    <div>
-      <h4>Seblak Prasmanan</h4>
-      <p>Rp 10.000</p>
-    </div>
-    <button onclick="addToCart('Seblak Prasmanan',10000)">+</button>
+<div class="app-header">🔥 Seblak Wafiq</div>
+<div class="menu-item">
+  <img src="images/seblak1.jpg">
+  <div>
+    <h4>Seblak</h4>
+    <p>Rp 10000</p>
   </div>
-
-  <div class="menu-item">
-    <img src="images/seblak2.jpg">
-    <div>
-      <h4>Seblak Paket</h4>
-      <p>Rp 15.000</p>
-    </div>
-    <button onclick="addToCart('Seblak Paket',15000)">+</button>
-  </div>
-
+  <button onclick="addToCart('Seblak',10000)">+</button>
 </div>
-
-<!-- BOTTOM NAV -->
-<div class="bottom-nav">
-  <button onclick="openCart()">🛒</button>
-  <button onclick="ambilLokasi()">📍</button>
-  <button onclick="checkout()">Checkout</button>
-</div>
-
+<div id="map"></div>
+<button onclick="checkout()">Checkout</button>
+<script src="config.js"></script>
 <script src="script.js"></script>
+<script src="https://maps.googleapis.com/maps/api/js?key=API_KEY_KAMU&callback=initMap" async></script>
 </body>
 </html>
